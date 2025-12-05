@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.line-over{
+    background-color:cornflowerblue;
+    width: 500px;
+    height: 1px;
+    margin-top: 20px;
+}
+
+.line-down{
+    background-color:cornflowerblue;
+    width: 500px;
+    height: 1px;
+    margin-top: 20px;
+}
+
+.all-left{
+    color: white;
+    background-color: #372aac;
+    width: 23vw;
+    overflow: hidden;
+}
+
+.shield-img{
+    width: 45px;
+}
+
+.dashboard-img, .dollar-img, .package-img, .log-out-img, .user-img{
+    width: 33px;
+}
+
+/* .log-out-img{ */
+    /* filter: ; */
+/* } */
+
+
+.shield-name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   margin-top: 25px;
+}
+
+.name-logo{
+    margin-left: 5px;
+}
+
+.three-left{
+    margin-top: 50px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.dashboard{
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    gap: 8px;
+}
+
+.financial{
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    gap: 8px;
+}
+
+.stock{
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    gap: 8px;
+}
+
+.final-left{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 50px;
+}
+
+.leave{
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    gap: 8px;
+    margin-top: 220px;
+    color:rgb(233, 81, 112);
+}
+
+
+.two-text{
+    display: flex;
+    flex-direction: column;
+}
+
+.user{
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    gap: 8px;
+    margin-top: -75px;
+}
+
+.who-is-user{
+    font-size: 13px;
+}
+
+.user_name{
+    font-size: 18px;
+}
+
+.all-site{
+    display: flex;
+}
+
+.title-right{
+    margin: 50px;
+    margin-top: 50px;
+}
+
+.dashboard-right{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 25px;
+}
+
+.row{
+    width: 73vw;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.blocos{
+    background-color: #fff;
+    padding: 20px;
+    min-width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+.blocos1{
+    background-color: #fff;
+    padding: 20px;
+    min-width: 200px;
+    height: 240px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+.flex{
+    flex: 3;
+}
+
+.flex2{
+    flex: 3;
+}
+
+.flex3{
+    flex: 1;
+}
